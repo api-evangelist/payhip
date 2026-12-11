@@ -72,21 +72,42 @@ Payhip is an all-in-one e-commerce platform that lets creators sell digital down
 
 Everything profiled for Payhip is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/payhip/](https://apis.io/providers/payhip/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (2)
 
 - [Payhip Coupons API](https://apis.io/apis/payhip/payhip-coupons-api/) — Create, list, and retrieve discount coupons.
 - [Payhip License Keys API](https://apis.io/apis/payhip/payhip-license-keys-api/) — Verify and manage software license keys issued for Payhip products.
-- [Payhip API](https://apis.io/apis/payhip/payhip-payhip-api-api/) — The Payhip API API from Payhip — 0 operation(s) for payhip api.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Payhip Webhooks](https://apis.io/asyncapis/payhip/payhip-webhooks/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Payhip Agentic Access](https://apis.io/agentic-access/payhip/payhip-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [Coupon](https://apis.io/schemas/payhip/payhip-coupon/)
+- [CouponEnvelope](https://apis.io/schemas/payhip/payhip-coupon-envelope/)
+- [CouponInput](https://apis.io/schemas/payhip/payhip-coupon-input/)
+- [LicenseEnvelope](https://apis.io/schemas/payhip/payhip-license-envelope/)
+- [LicenseKeyRef](https://apis.io/schemas/payhip/payhip-license-key-ref/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Payhip Context](https://apis.io/jsonld/payhip/payhip-context/)
 
 #### Collections (3)
 
@@ -95,6 +116,12 @@ Postman and Open Collection request collections.
 - [Payhip API](https://apis.io/collections/payhip/open-payhip/)
 - [Payhip Coupons API](https://apis.io/collections/payhip/open-payhip-coupons-api/)
 - [Payhip Coupons License Keys API](https://apis.io/collections/payhip/open-payhip-license-keys-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Payhip API Rules](https://apis.io/rules/payhip/payhip-rules/)
 
 #### Security (2)
 
@@ -127,23 +154,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://payhip.com)
 - [Documentation](https://help.payhip.com/category/48-developer)
+- [Getting started](https://help.payhip.com/category/40-getting-started)
 - [API reference](https://payhip.com/api-reference)
 - [Blog](https://payhip.com/blog/)
 
 ## API Evangelist rating
 
-**Kin Score 24.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 45.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Contract quality | 58.4 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 23.9** — agent-aware
+**Agent readiness 32.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -153,10 +181,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -166,8 +194,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.7** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/payhip/](https://apis.io/providers/payhip/).
 
